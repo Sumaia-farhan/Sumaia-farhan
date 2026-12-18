@@ -2,7 +2,7 @@
 
 Software engineer who enjoys building clean, reliable software and learning something new every day.
 
-- 💻 Working mostly with **Python** and **JavaScript**
+- 💻 Working mostly with **Php** and **JavaScript** and **Reactjs**
 - 🌱 Currently sharpening my skills in backend development and system design
 - 📝 Keeping daily notes on what I learn
 
